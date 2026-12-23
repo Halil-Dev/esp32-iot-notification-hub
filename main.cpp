@@ -18,7 +18,7 @@ const char* WIFI_2_SSID = "YOUR_BACKUP_WIFI_SSID";
 const char* WIFI_2_PASS = "YOUR_BACKUP_WIFI_PASSWORD";
 
 // Webhook / Messaging API Configuration
-String API_RECIPIENT = "%2B905XXXXXXXXX"; 
+String API_RECIPIENT = "YOUR_RECIPIENT_ID"; 
 String API_KEY       = "YOUR_API_KEY";
 String ALERT_MESSAGE = "Status%20Alert%3A%20Button%20Triggered";
 
